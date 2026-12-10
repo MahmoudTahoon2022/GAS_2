@@ -1,8 +1,8 @@
 {
   "devices": {
     "GAS_2": {
-      "version": "2.8",
-      "bin": "https://raw.githubusercontent.com/MahmoudTahoon2022/GAS_2/main/2.8.bin",
+      "version": "2.9",
+      "bin": "https://raw.githubusercontent.com/MahmoudTahoon2022/GAS_2/main/2.9.bin",
       "force": false
     }
   }
